@@ -1,0 +1,1 @@
+import{i as e}from"./index-DOQ0f5FL.js";var t=e();function n(){return(0,t.jsx)(`p`,{className:`dgi-site-visitors`,"data-dgi-site-visitors":!0,role:`status`,"aria-label":`방문자 수`,children:(0,t.jsx)(`span`,{"data-dgi-visitors":!0,children:`오늘 — · 전체 —`})})}export{n as t};
